@@ -218,6 +218,11 @@ Templates help maintain a consistent tone while respecting technical audiences.
 
 The aim is not to endorse specific vendors but to document patterns and categories that work well in tech TA.
 
+**External tools & guides:**
+
+- [Superhighway Talent Research Agent](https://superhighway.walls.sh/guides/talent-research-agent)
+  - Python agent that researches job-market demand, salary ranges, key skills, and hiring trends for any role using live web search. Generates structured talent briefs (salary bands, top skills in demand, geographic hubs, sourcing recommendations) for recruiters, HR teams, and compensation analysts. Pay-per-call, no signup.
+
 ---
 
 ## 8. Learning Resources
